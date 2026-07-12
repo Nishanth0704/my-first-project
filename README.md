@@ -1,2 +1,1 @@
-# my-first-project
-"This is my first project on GitHub."
+A full-stack web app with a React (Vite) frontend and Express backend, showcasing a simple API-connected UI.
